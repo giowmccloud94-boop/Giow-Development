@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="GiowDev Technologies - Desarrollo Full Stack, software, páginas web, ciberseguridad, automatización e infraestructura tecnológica." />
-  <meta name="keywords" content="desarrollo web, full stack, programación, software, ciberseguridad, automatización, tecnología, GiowDev Technologies" />
+  <meta name="description" content="GiowDev Technologies: desarrollo de software, aplicaciones móviles, sitios web y soluciones en sistemas computacionales." />
+  <meta name="keywords" content="desarrollo web, software, aplicaciones móviles, sistemas computacionales, bases de datos, videojuegos, GiowDev Technologies" />
   <meta name="author" content="GiowDev Technologies" />
-  <title>GiowDev Technologies | Full Stack Development & IT Solutions</title>
+  <title>GiowDev Technologies | Desarrollo de software y sistemas computacionales</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -587,7 +587,7 @@
       }
     }
 
-    @media (max-width: 720px) {
+    @media (max-width: 900px) {
       .menu-btn {
         display: block;
       }
@@ -638,7 +638,13 @@
         padding: 24px;
       }
     }
+    section[id] { scroll-margin-top: 90px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
   </style>
+  <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
   <header>
@@ -655,11 +661,12 @@
         <a href="#nosotros">Nosotros</a>
         <a href="#servicios">Servicios</a>
         <a href="#tecnologias">Tecnologías</a>
+        <a href="#formacion">Formación</a>
         <a href="#portafolio">Portafolio</a>
         <a href="#contacto" class="nav-cta">Cotizar Proyecto</a>
       </nav>
 
-      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-controls="navLinks" aria-expanded="false">☰</button>
     </div>
   </header>
 
@@ -667,10 +674,10 @@
     <section class="hero" id="inicio">
       <div class="container hero-grid">
         <div class="hero-content reveal">
-          <div class="badge"><span class="badge-dot"></span> Full Stack Development & IT Solutions</div>
-          <h1>Soluciones tecnológicas para negocios modernos.</h1>
+          <div class="badge"><span class="badge-dot"></span> Software Development & IT Solutions</div>
+          <h1>Desarrollo de software y soluciones tecnológicas.</h1>
           <p>
-            En <strong>GiowDev Technologies</strong> desarrollamos páginas web, software, sistemas, automatizaciones, soluciones de ciberseguridad e infraestructura digital para empresas, emprendedores y profesionales.
+            En <strong>GiowDev Technologies</strong> desarrollamos sitios web, aplicaciones móviles y sistemas informáticos adaptados a las necesidades de empresas, organizaciones, emprendedores y profesionales.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://wa.me/18495721996" target="_blank" rel="noopener">Solicitar cotización</a>
@@ -690,9 +697,9 @@
   services: [
     "Web Development",
     "Software Development",
-    "Cybersecurity",
+    "Mobile Development",
     "Automation",
-    "IT Infrastructure"
+    "Databases & IT Solutions"
   ],
   mission: "Build smart digital solutions"
 };</code></pre>
@@ -700,16 +707,16 @@
 
           <div class="stats">
             <div class="stat">
-              <strong>360°</strong>
+              <strong>IT</strong>
               <span>Soluciones IT</span>
             </div>
             <div class="stat">
-              <strong>Full</strong>
-              <span>Stack</span>
+              <strong>Apps</strong>
+              <span>Desarrollo móvil</span>
             </div>
             <div class="stat">
               <strong>Web</strong>
-              <span>Software & Security</span>
+              <span>Desarrollo web</span>
             </div>
           </div>
         </div>
@@ -719,24 +726,24 @@
     <section id="nosotros">
       <div class="container">
         <div class="section-header reveal">
-          <h2>Una desarrolladora tecnológica con visión integral.</h2>
+          <h2>Tecnología, software y sistemas computacionales.</h2>
           <p>Diseñamos, programamos y optimizamos soluciones digitales pensadas para crecer con tu negocio.</p>
         </div>
 
         <div class="about-box reveal">
           <div>
             <p>
-              <strong>GiowDev Technologies</strong> nace con el propósito de ofrecer servicios tecnológicos completos, desde una página web profesional hasta sistemas personalizados, automatizaciones, seguridad digital e infraestructura.
+              <strong>GiowDev Technologies</strong> es una iniciativa tecnológica independiente dedicada al desarrollo de software y soluciones digitales, fundada por Giowffthy Espinosa, estudiante de Ingeniería en Sistemas Computacionales en UTEL.
             </p>
             <p>
-              Nuestro enfoque combina desarrollo full stack, pensamiento estratégico y soluciones prácticas para que cada proyecto tenga una base sólida, moderna y escalable.
+              Nuestro enfoque combina programación, análisis y diseño de sistemas, bases de datos y buenas prácticas de desarrollo para construir soluciones funcionales y adaptadas a cada proyecto.
             </p>
           </div>
 
           <div class="check-list">
             <div class="check-item">✅ <span><b>Desarrollo completo:</b> frontend, backend, bases de datos y despliegue.</span></div>
             <div class="check-item">✅ <span><b>Soluciones a medida:</b> proyectos adaptados a cada negocio.</span></div>
-            <div class="check-item">✅ <span><b>Seguridad y rendimiento:</b> páginas rápidas, protegidas y optimizadas.</span></div>
+            <div class="check-item">✅ <span><b>Seguridad y rendimiento:</b> buenas prácticas de protección y optimización.</span></div>
             <div class="check-item">✅ <span><b>Soporte tecnológico:</b> mantenimiento, mejoras y asistencia técnica.</span></div>
           </div>
         </div>
@@ -747,7 +754,7 @@
       <div class="container">
         <div class="section-header reveal">
           <h2>Servicios principales</h2>
-          <p>Todo tipo de desarrollo e informática para llevar tu proyecto al siguiente nivel.</p>
+          <p>Soluciones de desarrollo y tecnología con alcance definido según las necesidades de cada proyecto.</p>
         </div>
 
         <div class="services-grid">
@@ -782,7 +789,7 @@
             <ul>
               <li>• Seguridad web</li>
               <li>• Configuración segura</li>
-              <li>• Revisión de vulnerabilidades</li>
+              <li>• Revisión básica de configuraciones</li>
               <li>• Protección de accesos</li>
             </ul>
           </article>
@@ -822,6 +829,24 @@
               <li>• Consultoría técnica</li>
             </ul>
           </article>
+          <article class="service-card reveal">
+            <div class="icon">📱</div>
+            <h3>Aplicaciones móviles</h3>
+            <p>Desarrollo y prototipado de aplicaciones multiplataforma.</p>
+            <ul><li>• Flutter</li><li>• Android e iOS</li><li>• Interfaces y pruebas</li></ul>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon">🗄️</div>
+            <h3>Bases de datos</h3>
+            <p>Diseño y organización de información.</p>
+            <ul><li>• Modelado relacional</li><li>• Consultas SQL</li><li>• Integración con aplicaciones</li></ul>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon">🎮</div>
+            <h3>Desarrollo de videojuegos</h3>
+            <p>Prototipos y experiencias interactivas.</p>
+            <ul><li>• Videojuegos 2D</li><li>• Programación de mecánicas</li><li>• Pruebas de funcionamiento</li></ul>
+          </article>
         </div>
       </div>
     </section>
@@ -830,23 +855,38 @@
       <div class="container">
         <div class="section-header reveal">
           <h2>Tecnologías y herramientas</h2>
-          <p>Trabajamos con tecnologías modernas para construir soluciones funcionales, seguras y escalables.</p>
+          <p>Tecnologías utilizadas en proyectos, prácticas y formación continua.</p>
         </div>
 
-        <div class="tech-stack reveal">
-          <span class="tech-pill">HTML5</span>
-          <span class="tech-pill">CSS3</span>
-          <span class="tech-pill">JavaScript</span>
-          <span class="tech-pill">React</span>
-          <span class="tech-pill">Node.js</span>
-          <span class="tech-pill">Python</span>
-          <span class="tech-pill">PHP</span>
-          <span class="tech-pill">MySQL</span>
-          <span class="tech-pill">MongoDB</span>
-          <span class="tech-pill">GitHub</span>
-          <span class="tech-pill">Linux</span>
-          <span class="tech-pill">Cloud</span>
-          <span class="tech-pill">Cybersecurity</span>
+        <div class="reveal" style="margin-bottom:24px;">
+          <h3 style="text-align:center;margin-bottom:12px;">Lenguajes y web</h3>
+          <div class="tech-stack"><span class="tech-pill">HTML5</span><span class="tech-pill">CSS3</span><span class="tech-pill">JavaScript</span><span class="tech-pill">C</span><span class="tech-pill">C++</span><span class="tech-pill">C#</span><span class="tech-pill">Dart</span><span class="tech-pill">SQL</span></div>
+        </div>
+        <div class="reveal" style="margin-bottom:24px;">
+          <h3 style="text-align:center;margin-bottom:12px;">Frameworks y desarrollo</h3>
+          <div class="tech-stack"><span class="tech-pill">Flutter</span><span class="tech-pill">.NET</span><span class="tech-pill">ASP.NET Core</span><span class="tech-pill">Unity</span><span class="tech-pill">Godot</span><span class="tech-pill">raylib</span></div>
+        </div>
+        <div class="reveal" style="margin-bottom:24px;">
+          <h3 style="text-align:center;margin-bottom:12px;">Bases de datos</h3>
+          <div class="tech-stack"><span class="tech-pill">MySQL</span><span class="tech-pill">SQL Server</span></div>
+        </div>
+        <div class="reveal" style="margin-bottom:24px;">
+          <h3 style="text-align:center;margin-bottom:12px;">Herramientas y entornos</h3>
+          <div class="tech-stack"><span class="tech-pill">Git</span><span class="tech-pill">GitHub</span><span class="tech-pill">VS Code</span><span class="tech-pill">CMake</span><span class="tech-pill">Ninja</span><span class="tech-pill">FVM</span><span class="tech-pill">Android SDK</span><span class="tech-pill">Xcode</span><span class="tech-pill">PowerShell</span><span class="tech-pill">Windows</span><span class="tech-pill">Linux</span><span class="tech-pill">macOS</span></div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="formacion">
+      <div class="container">
+        <div class="section-header reveal"><h2>Formación académica</h2><p>Aprendizaje universitario y desarrollo profesional continuo.</p></div>
+        <div class="about-box reveal">
+          <div><h3>Ingeniería en Sistemas Computacionales</h3><p>Universidad UTEL · Estudios en curso</p><p>Formación orientada al análisis, diseño y desarrollo de sistemas informáticos.</p></div>
+          <div class="check-list">
+            <div class="check-item">✓ <span><b>Áreas de formación:</b> programación, análisis y diseño de sistemas, arquitectura de computadoras, álgebra y física.</span></div>
+            <div class="check-item">✓ <span><b>Áreas en estudio:</b> bases de datos, sistemas operativos y electrónica.</span></div>
+          </div>
         </div>
       </div>
     </section>
@@ -864,7 +904,7 @@
             <p>Estudiamos tu necesidad, objetivos, público y tipo de solución requerida.</p>
           </div>
           <div class="process-card reveal">
-            <h3>Planificación</h3>
+            <h3>Planificación y diseño</h3>
             <p>Definimos estructura, tecnologías, funciones, diseño y alcance del proyecto.</p>
           </div>
           <div class="process-card reveal">
@@ -921,6 +961,26 @@
               <a href="https://giowmccloud94-boop.github.io/Giow-Mccloud-VoiceOver-/" target="_blank" rel="noopener">Ver proyecto →</a>
             </div>
           </article>
+          <article class="portfolio-card reveal">
+            <div class="portfolio-img">Telecine LATAM</div>
+            <div class="portfolio-content"><h3>Plataforma editorial digital</h3><p>Sitio de televisión, cine y streaming.</p><a href="https://telecinelatam.lat/" target="_blank" rel="noopener">Ver proyecto →</a></div>
+          </article>
+          <article class="portfolio-card reveal">
+            <div class="portfolio-img">GiowDev Technologies</div>
+            <div class="portfolio-content"><h3>Plataforma empresarial</h3><p>Presentación de servicios tecnológicos.</p><a href="#inicio">Ver proyecto →</a></div>
+          </article>
+          <article class="portfolio-card reveal">
+            <div class="portfolio-img">TRON 2600</div>
+            <div class="portfolio-content"><h3>Desarrollo de videojuegos</h3></div>
+          </article>
+          <article class="portfolio-card reveal">
+            <div class="portfolio-img">SANET</div>
+            <div class="portfolio-content"><h3>Desarrollo de aplicaciones móviles</h3></div>
+          </article>
+          <article class="portfolio-card reveal">
+            <div class="portfolio-img">Prototipo .NET Web API</div>
+            <div class="portfolio-content"><h3>Desarrollo backend</h3><p>Prototipo de API web.</p></div>
+          </article>
         </div>
       </div>
     </section>
@@ -930,7 +990,7 @@
         <div class="cta-box reveal">
           <h2>¿Necesitas una solución tecnológica?</h2>
           <p>
-            Hablemos de tu proyecto. Podemos ayudarte con páginas web, software, automatización, ciberseguridad, infraestructura o soporte tecnológico.
+            Hablemos de tu proyecto. Podemos ayudarte con sitios web, aplicaciones móviles, software, bases de datos, automatización o soporte tecnológico.
           </p>
           <div class="hero-actions" style="justify-content:center;">
             <a class="btn btn-primary" href="https://wa.me/18495721996" target="_blank" rel="noopener">Escribir por WhatsApp</a>
@@ -957,12 +1017,14 @@
     const navLinks = document.getElementById('navLinks');
 
     menuBtn.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
+      const open = navLinks.classList.toggle('active');
+      menuBtn.setAttribute('aria-expanded', String(open));
     });
 
     document.querySelectorAll('.nav-links a').forEach(link => {
       link.addEventListener('click', () => {
         navLinks.classList.remove('active');
+        menuBtn.setAttribute('aria-expanded', 'false');
       });
     });
 
